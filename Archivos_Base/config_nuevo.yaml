@@ -1,14 +1,14 @@
 directorios:  # Definidos relativos al root del repo -> al leerse en el script se pasan a absolutas para respetar los setwd()
-  datasets: "../datasets"   #"C:/Users/Laura/Documents/DMEyF/datasets/"
-  exp: "../exp"             #"C:/Users/Laura/Documents/DMEyF/exp/"
+  datasets: "../../datasets"    
+  exp: "../../exp"             
 
 
 training:  
-  semilla_primigenia: [230047]
-  semillas: [230047, 230059, 230063, 230077, 230081, 137363,  284309,	417563,	638417,	873457]
+  semilla_primigenia: [366889]
+  semillas: [366889,  110017, 445567, 330017, 531689, 550007, 723493, 880001, 991621, 990001] 
   train: [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102,202103,202104]
   validate: [202104]
-  train_final: [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102,202103,202104]
+  train_final:  [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102,202103,202104]
   future: [202106]
   undersampling: 0.1                                                          #BASELINE
   training_pct: 70                                                            #BASELINE
@@ -17,12 +17,12 @@ training:
   campos_excluidos: ["numero_de_cliente", "foto_mes", "clase_ternaria"]       #BASELINE
 
 bayesian:
-  exp_name: "Baseline_nuevo_test_yaml"
-  kmaldicion: 1                                            #BASELINE
+  exp_name: "Experimento_100"
+  kmaldicion: 1                                           #BASELINE    ##1 original
   ksemillerio: 1                                           #BASELINE
   repe: 1                                                  #BASELINE
   iteraciones: 0                                           #BASELINE
-  init: 12                                                 # 12 EVALUACIONES TOTALES (diseno inicial de mlr3mbo, fijo en 4 x 3 hiperparametros), a mlrMBO se le pasa "n_evals = iteraciones + init"
+  init: 12                                                 # 12 EVALUACIONES TOTALES (diseno inicial de mlr3mbo, fijo en 4 x 3 hiperparametros), a mlrMBO se le pasa "n_evals = iteraciones + init"  --12
   
 lgbm:
   hs: #Parametros a explorar con sus rangos
@@ -44,7 +44,7 @@ lgbm:
     lambda_l1 : 0.0
     lambda_l2 : 0.0
     max_bin : 31
-    num_threads : 0
+    num_threads : 2    #Modificado
 
     bagging_fraction : 1.0
     pos_bagging_fraction : 1.0
@@ -68,4 +68,4 @@ lgbm:
     num_leaves : 1024         # se modificara
     min_sum_hessian_in_leaf : 1.0e-06  # se modificara
 
-notify: "https://ntfy.sh/germancito"
+
