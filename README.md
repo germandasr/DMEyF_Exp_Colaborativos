@@ -1,7 +1,3 @@
 # DMEyF 2026 – Repo colaborativo
 
-Verán como base el notebook **BASELINE_FINAL.ipynb**, que armamos con nuestro equipo como primer modelo (R en Jupyter).
-
-A partir de acá, ¡que arranquen las mejoras y el esqueleto colaborativo!
-
-⚠️ El repo es público: no suban datasets, tokens ni credenciales.
+Dentro de la carpeta Experimentos se encuentra el script donde se eliminan la mitad de los atributos del set de datos, intentando al menos igualar la ganancia del modelo base, lo cual no se consegui.
