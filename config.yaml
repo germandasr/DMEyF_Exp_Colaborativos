@@ -5,7 +5,7 @@ directorios:  # Definidos relativos al root del repo -> al leerse en el script s
 
 
 training:  
-  semilla_primigenia: [230047]
+  semilla_primigenia: [284309]
   semillas: [230047, 230059, 230063, 230077, 230081, 137363,	284309,	417563,	638417,	873457]
   train: [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102,202103,202104]
   train_final: [201901,201902,201903,201904,201905,201906,201907,201908,201909,201910,201911,201912,202001,202002,202003,202004,202005,202006,202007,202008,202009,202010,202011,202012,202101,202102,202103,202104]
@@ -18,11 +18,11 @@ training:
 
 bayesian: 
   correr_BO: False                                         # Activa  la corrida de la BO y actualiaciones asociadas -> en False no se "archiva" BO_Log.txt
-  exp_name: "Baseline_XGB"
+  exp_name: "Baseline_xgb_284309"
   ksemillerio: 1                                           #BASELINE
   repe: 1                                                  #BASELINE
   iteraciones: 10                                          #BASELINE
-  init: 16                                                  # 10 ITERACIONES TOTALES, DADO POR "iteraciones" segun BASELINE, a mlrMBO se le pasa "n_evals = iteraciones + init"
+  init: 16                                                 # 10 ITERACIONES TOTALES, DADO POR "iteraciones" segun BASELINE, a mlrMBO se le pasa "n_evals = iteraciones + init"
 
 produccion:
   correr_prod: False                                        # Habilita la corrida de la celda 6.3 para "semillas_finales"
@@ -72,8 +72,8 @@ lgbm:
 
 predicciones:                       #Configura un runner para q tome los mejores HP del experimento (segun la carpeta configurada) y genere predicciones sin re-ejecutar todo lo anterior
   activar_runner: TRUE
-  semillas_runner: 200
-  predicciones_filename: "baseline_xgb.csv"
+  semillas_runner: 90
+  predicciones_filename: "baseline_xgb_284309.csv"
 
 xgboost:
   hs:

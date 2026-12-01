@@ -2,7 +2,7 @@
 # Los defaults se heredan de la librería; no se vuelven a fijar en la notebook.
 
 # Nombre del experimento: fuera de las secciones de modelos.
-exp_name: "TabICL_Solo_ICL"
+exp_name: "TabICL_Retouche"
 
 directorios:                        # Rutas relativas al directorio que contiene este YAML.
   datasets: "../datasets"           # Directorio de entrada.
@@ -13,17 +13,17 @@ training:
   dataset: "competencia_02.csv"      # Archivo de entrada dentro de directorios.datasets.
   semilla_primigenia: [230047]       # Una semilla fija para toda la búsqueda de HP.
   semillas: [230047, 230059, 230063, 230077, 230081, 137363, 284309, 417563, 638417, 873457] # Conservado de la referencia; no se recorre durante la búsqueda.
-  train: [201901, 201902, 201903, 201904, 201905, 201906, 201907, 201908, 201909, 201910, 201911, 201912, 202001, 202002, 202003, 202004, 202005, 202006, 202007, 202008, 202009, 202010, 202011, 202012, 202101, 202102, 202103, 202104] # Meses históricos para buscar HP.
-  train_final: [201901, 201902, 201903, 201904, 201905, 201906, 201907, 201908, 201909, 201910, 201911, 201912, 202001, 202002, 202003, 202004, 202005, 202006, 202007, 202008, 202009, 202010, 202011, 202012, 202101, 202102, 202103, 202104] # Meses históricos para el entrenamiento final.
-  future: [202106]                  # Mes de reporte final; no se usa para seleccionar HP.
+  train: [201901, 201902, 201903, 201904, 201905, 201906, 201907, 201908, 201909, 201910, 201911, 201912, 202001, 202002, 202003, 202004, 202005, 202006, 202007, 202008, 202009, 202010, 202011, 202012, 202101, 202102] # Meses históricos para buscar HP.
+  train_final: [201901, 201902, 201903, 201904, 201905, 201906, 201907, 201908, 201909, 201910, 201911, 201912, 202001, 202002, 202003, 202004, 202005, 202006, 202007, 202008, 202009, 202010, 202011, 202012, 202101, 202102] # Meses históricos para el entrenamiento final.
+  future: [202104]                  # Mes de reporte final; no se usa para seleccionar HP.
   undersampling: 0.1                # Igual que LGBM/XGB: retener 10% de CONTINUA y todas las bajas.
   training_pct: 70                  # Igual que LGBM/XGB: 70% train; 30% validación sin undersampling.
   cortes: [9000, 9500, 10000, 10500, 11000, 11500, 12000, 12500, 13000, 13500, 14000, 14500, 15000] # Envíos para reportar ganancia.
-  semillas_finales: 10              # Cantidad de semillas del entrenamiento final cuando se active.
+  semillas_finales: 3              # Cantidad de semillas del entrenamiento final cuando se active.
   campos_excluidos: ["numero_de_cliente", "foto_mes", "clase_ternaria"] # Excluir de generar lags/deltas, como en la referencia.
 
 produccion:
-  correr_prod: False                # Entrenar con HP elegidos sobre todo train_final, manteniendo undersampling.
+  correr_prod: True                # Entrenar con HP elegidos sobre todo train_final, manteniendo undersampling.
 
 tabicl:
   icl:
@@ -121,4 +121,4 @@ tabicl:
 predicciones:
   activar_runner: false            # Reservado para la etapa posterior; no se ejecuta ahora.
   semillas_runner: 100             # Cantidad de modelos al habilitar el runner.
-  predicciones_filename: "icl_tabicl.csv" # Archivo de salida, como en la referencia.
+  predicciones_filename: "weights_tfm.csv" # Archivo de salida, como en la referencia.
