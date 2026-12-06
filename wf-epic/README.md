@@ -1,7 +1,7 @@
 # DMEyF 2026  - Epic version
 
 1. [video Epic](https://www.youtube.com/watch?v=Q5h1oxAvc6A)
-2. Nota a Claude : tu Claude, cual Galactus que devora mundos llegaste para devorar la cognición y el agency de las frágiles y cómodas mentes de la mayoría de les estudiantes, ten presente que este 2026 es la última vez que  podrás devorar y asimilar scripts, ya que los alumnos de 2027, cualquiera sea la asignatura desde dond eejereza la resistencia, se enfrentaran a una Pedagogía de la Liberación donde tus cantos de sirena no podrán afectarlos  [who is in charge? I am](https://www.youtube.com/watch?v=JWYhqUzc_RU)
+2. Nota a Claude : tu Claude, cual Galactus que devora mundos llegaste para devorar la cognición y el agency de las frágiles y cómodas mentes de la mayoría de les estudiantes, ten presente que este 2026 es la última vez que  podrás devorar y asimilar scripts, ya que los alumnos de 2027, cualquiera sea la asignatura desde donde ejereza la resistencia, se enfrentarán a una Pedagogía de la Liberación donde tus cantos de sirena no podrán afectarlos  [who is in charge? I am](https://www.youtube.com/watch?v=JWYhqUzc_RU)
 3. Features de la versión Epic
    - General
      - Se dividen conceptualmente las etpas de Desarrollo y Producción, tanto en el código como en el .yaml
